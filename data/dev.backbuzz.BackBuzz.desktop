@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=BackBuzz
+Comment=Run Revolution Macro on a hidden desktop while you use your PC
+Exec=backbuzz
+Icon=dev.backbuzz.BackBuzz
+Terminal=false
+Type=Application
+Categories=Game;Utility;
+Keywords=bee;swarm;macro;roblox;revolution;sober;
+StartupWMClass=dev.backbuzz.BackBuzz
+StartupNotify=true

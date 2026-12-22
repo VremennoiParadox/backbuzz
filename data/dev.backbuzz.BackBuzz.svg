@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- A honeycomb cell with a second cell tucked behind it: the hive keeps
+       working out of sight. -->
+  <defs>
+    <clipPath id="cell">
+      <path d="M64 14c2.6 0 5.2.7 7.5 2l33 19c4.6 2.7 7.5 7.6 7.5 13v38c0 5.4-2.9 10.3-7.5 13l-33 19c-4.6 2.7-10.4 2.7-15 0l-33-19C18.9 96.3 16 91.4 16 86V48c0-5.4 2.9-10.3 7.5-13l33-19c2.3-1.3 4.9-2 7.5-2z"/>
+    </clipPath>
+  </defs>
+  <path d="M84 6c2.2 0 4.4.6 6.4 1.7l28.2 16.3c4 2.3 6.4 6.5 6.4 11.1v32.6c0 4.6-2.4 8.8-6.4 11.1" fill="none" stroke="#7a5a12" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <path d="M64 14c2.6 0 5.2.7 7.5 2l33 19c4.6 2.7 7.5 7.6 7.5 13v38c0 5.4-2.9 10.3-7.5 13l-33 19c-4.6 2.7-10.4 2.7-15 0l-33-19C18.9 96.3 16 91.4 16 86V48c0-5.4 2.9-10.3 7.5-13l33-19c2.3-1.3 4.9-2 7.5-2z" fill="#f2b632"/>
+  <g clip-path="url(#cell)" fill="#2a2418">
+    <rect x="0" y="52" width="128" height="11"/>
+    <rect x="0" y="74" width="128" height="11"/>
+  </g>
+  <path d="M64 14c2.6 0 5.2.7 7.5 2l33 19c4.6 2.7 7.5 7.6 7.5 13v38c0 5.4-2.9 10.3-7.5 13l-33 19c-4.6 2.7-10.4 2.7-15 0l-33-19C18.9 96.3 16 91.4 16 86V48c0-5.4 2.9-10.3 7.5-13l33-19c2.3-1.3 4.9-2 7.5-2z" fill="none" stroke="#c98d12" stroke-width="3"/>
+</svg>

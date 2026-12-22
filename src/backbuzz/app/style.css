@@ -1,0 +1,85 @@
+/* BackBuzz: kept deliberately small. Colors come from the user's libadwaita
+   theme (Caelestia writes it), so nothing here hard-codes a palette. */
+
+.live-frame {
+  border-radius: 14px;
+  background-color: black;
+  outline: 1px solid alpha(currentColor, 0.08);
+  outline-offset: -1px;
+}
+
+.live-frame.controlling {
+  outline: 2px solid var(--accent-bg-color);
+  outline-offset: -2px;
+}
+
+.live-placeholder {
+  color: alpha(white, 0.55);
+}
+
+.live-placeholder .title-3 {
+  color: alpha(white, 0.85);
+}
+
+/* small translucent pills over the live picture */
+.chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: alpha(black, 0.55);
+  color: white;
+  font-size: 0.86em;
+  font-feature-settings: "tnum";
+}
+
+.chip .dot {
+  min-width: 7px;
+  min-height: 7px;
+  border-radius: 99px;
+  background-color: alpha(white, 0.45);
+}
+
+.chip .dot.running { background-color: var(--success-color); }
+.chip .dot.busy { background-color: var(--warning-color); }
+.chip .dot.error { background-color: var(--error-color); }
+
+.overlay-button,
+.overlay-toggle {
+  border-radius: 999px;
+  background-color: alpha(black, 0.55);
+  color: white;
+  min-height: 28px;
+  padding: 0 4px;
+}
+
+.overlay-button:hover { background-color: alpha(black, 0.7); }
+.overlay-button:checked { background-color: var(--accent-bg-color); color: var(--accent-fg-color); }
+
+.overlay-toggle { padding: 2px; }
+.overlay-toggle toggle { color: alpha(white, 0.75); min-height: 24px; padding: 0 10px; border-radius: 999px; }
+.overlay-toggle toggle:checked { background-color: alpha(white, 0.18); color: white; }
+
+.status-line {
+  font-feature-settings: "tnum";
+}
+
+.main-action {
+  min-width: 96px;
+}
+
+.step-number {
+  min-width: 26px;
+  min-height: 26px;
+  border-radius: 99px;
+  background-color: alpha(currentColor, 0.1);
+  font-weight: bold;
+  font-size: 0.9em;
+}
+
+.step-number.done {
+  background-color: var(--accent-bg-color);
+  color: var(--accent-fg-color);
+}
+
+/* schedule day toggles: make the chosen days obvious in any theme */
+.days button { min-width: 30px; min-height: 30px; padding: 0; }
+.days button:checked { background-color: var(--accent-bg-color); color: var(--accent-fg-color); }
